@@ -1,1 +1,1 @@
-![](C:\Users\oesqu\Downloads)
+![](https://github.com/Dcastroe10/Tercer-Proyecto-Datos-I/blob/main/imagenes/Diagrama%20de%20Clases.drawio.png)
