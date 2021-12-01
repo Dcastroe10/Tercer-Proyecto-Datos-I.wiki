@@ -1,4 +1,4 @@
-Tercer Proyecto - Algoritmos y Estructuras de Datos 1
+**Tercer Proyecto - Algoritmos y Estructuras de Datos 1**
 
 Daniel Castro 
 
